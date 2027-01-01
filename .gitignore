@@ -1,0 +1,16 @@
+__pycache__/
+*.py[cod]
+.bridge-venv/
+.venv/
+.env*
+results/
+课设成果/
+工作桥_*/
+*.zip
+*.dwg
+*.dxf
+*.pdf
+*.docx
+*.exe
+*.log
+.DS_Store

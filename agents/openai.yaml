@@ -1,0 +1,4 @@
+interface:
+  display_name: "水闸工作桥 · 跨 Agent 版"
+  short_description: "输入班级及序号生成水闸工作桥计算书、计划书、三张图纸和复核清单"
+  default_prompt: "使用 $hydro-bridge-universal 为三班04号生成课设。"
